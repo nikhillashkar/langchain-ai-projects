@@ -83,10 +83,3 @@ if st.button("Generate", type="primary"):
     with st.expander("Raw Blog", expanded=False):
         st.code(final)
         
-    
-
-
-
-
-
-
